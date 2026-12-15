@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Delicacies</title>
+    <link rel="stylesheet" type="text/css" href="delicacies.css">
+</head>
+
+<body>
+    <div class="Overall">
+        <div class="navibar">
+            <ul>
+                <div class="navipic">
+                    <li><a href="index.html"><img src="image/Homepage_Logo_lefttop_new.png"
+                                alt="TourMaguro.logo"></a></li>
+                </div>
+                <div class="navifonts">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="delicacies.html">Delicacies</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="sites.html">Sites</a></li>
+                    <li><a href="souvenirs.html">Souvenirs</a></li>
+                    <li><a href="tips.html">Tips</a></li>
+                </div>
+            </ul>
+        </div>
+        <div class="slideshow-container">
+
+            <div class="mySlides fade">
+                <div class="numbertext">1 / 3</div>
+                <img src="image/Delicacies_SushiShoyu.jpg" style="width:100%">
+                <div class="text">Delicacies: Sushi</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">2 / 3</div>
+                <img src="image/Delicacies_Wagashi.jpg" style="width:100%">
+                <div class="text">Delicacies: Wagashi</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">3 / 3</div>
+                <img src="image/Delicacies_Ramen.jpg" style="width:100%">
+                <div class="text">Delicacies: Ramen</div>
+            </div>
+
+        </div>
+        <br>
+
+        <div style="text-align:center">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <script>
+            let slideIndex = 0;
+            showSlides();
+
+            function showSlides() {
+                let i;
+                let slides = document.getElementsByClassName("mySlides");
+                let dots = document.getElementsByClassName("dot");
+                for (i = 0; i < slides.length; i++) {
+                    slides[i].style.display = "none";
+                }
+                slideIndex++;
+                if (slideIndex > slides.length) { slideIndex = 1 }
+                for (i = 0; i < dots.length; i++) {
+                    dots[i].className = dots[i].className.replace(" active", "");
+                }
+                slides[slideIndex - 1].style.display = "block";
+                dots[slideIndex - 1].className += " active";
+                setTimeout(showSlides, 2000); // Change image every 2 seconds
+            }
+        </script>
+        <hr>
+        <div class="topic">
+            <h1>Delicacies - Taste and Savour.</h1>
+        </div>
+        <hr class="hr2">
+        <div class="content1">
+            <h2>Kyoto is one of the most charming and attractive cities in Japan, and the local cuisine reflects this.
+                Vegetarian foods (shojin ryori), influenced by Chinese Buddhism, and Japanese course dinners (kaiseki
+                ryori), which were created as part of a traditional tea ceremony (chanoyu), offer a flavour of history.
+                At least once in their lives, everyone should have real Japanese food in the elegant setting of Kyoto.
+                Of course, you may always eat tasty dishes at reasonable costs.
+                So let's look at several places in Kyoto where you may get delicious food. I hope your future journey to
+                Kyoto is guided by your hunger!</h2>
+        </div>
+        <hr class="hr3">
+        <div class="boxtext">
+            <img src="image/Delicacies_UnaDon.jpg" alt="Unagi Don.jpg">
+            <h2>Unagi Don (鰻丼)</h2>
+            <h3>If you’re familiar with sushi, you might have encountered unagi on the menu. That’s the word for
+                freshwater eel in Japan. Unagi, or freshwater eel, is a real delicacy, often served in restaurants
+                dedicated to grilled unagi. This tender, toothsome fish, doused in sweet-salty soy sauce, is a
+                memorable meal, best enjoyed with white rice and cold sake. </h3>
+        </div>
+        <div class="boxtext2">
+            <img src="image/Delicacies_Shojin Ryori.jpg" alt="Shojin Ryori.jpg">
+            <h2>Shojin Ryori (しょうじんりょうり)</h2>
+            <h3>Shōjin ryōri, roughly translated as “devotion cuisine” is a type of Buddhist cuisine that is
+                made completely of plants and is typically served at festivals in temples and monasteries. These
+                meals are extremely healthful and are prepared using only vegetables, grains, seaweed, and fruit
+                in accordance with the Buddhist precepts of doing no damage to living things. And, of course, no
+                onion or garlic.</h3>
+        </div>
+        <div class="boxtext3">
+            <img src="image/Delicacies_Kaiseki.jpg" alt="Kaiseki.jpg">
+            <h2>Kaiseki (懐石)</h2>
+            <h3>Modern kaiseki, a rarefied and seasonal cuisine in Japan, is a must-try genre for food-interested
+                first-time visitors. This style, developed over centuries, uses upscale products, preparation processes,
+                and cooking techniques. Kaiseki, essentially "Japanese haute cuisine," is served on special occasions,
+                showcasing the country's culinary heritage.</h3>
+        </div>
+        <div class="boxtext4">
+            <img src="image/Delicacies_Obanzai.png" alt="Obanzai.jpg">
+            <h2>Obanzai (おばんざい)</h2>
+            <h3>Although obanzai ryori is a very straightforward dish, it must have certain components in order to be
+                called "Obanzai": At least half of the items must be obtained locally in Kyoto;
+                It must be seasonal produce. The "mottainai" (a sense of remorse over waste) notion must be reflected in
+                the food. This latter element is particularly crucial since, in order to prevent waste.
+            </h3>
+        </div>
+        <div class="boxtext5">
+            <img src="image/Delicacies_Uji Matcha.jpg" alt="UjiMatcha.jpg">
+            <h2>Uji Matcha (宇治抹茶)</h2>
+            <h3>Aichi, Uji, and Shizuoka has the unique distinction of being three of the most renowned matcha
+                manufacturers as well as being listed in Japan's Top 3 Big Teas. But Uji, which was only ever taken from
+                plants that were at least 30 years old, was maybe the best. It is thicker than other teas and has a
+                flavour that is deep, mellow, and strong.
+            </h3>
+        </div>
+        <div class="boxtext6">
+            <img src="image/Delicacies_Warabi Mochi.jpg" alt="Warabi Mochi.jpg">
+            <h2>Kyoto Warabi Mochi (蕨餅)</h2>
+            <h3>Warabimochi is a kind of Japanese sweet made of bracken starch. It is usually coated with toasted
+                soybean flour and it has a jelly-like chewy texture. It is especially popular during summer
+                season.Warabiko, or bracken starch, was the traditional ingredient in warabimochi. On top, before
+                serving, kuromitsu (brown sugar) syrup is occasionally added as a sweetener.
+            </h3>
+        </div>
+        <div class="boxtext7">
+            <img src="image/Delicacies_Miso Glazed Kamonasu Eggplant.jpg" alt="Miso Glazed Eggplant.jpg">
+            <h2>Miso Glazed Kamonasu Eggplant (茄子の味噌田楽)</h2>
+            <h3>A specialty of Kyoto, miso glazed eggplants are soft eggplants covered in a sweet-savory miso glaze. The
+                dish's umami flavours merge together to create a delicious balance between the creamy miso sauce and the
+                smokey eggplant.</h3>
+        </div>
+        <div class="boxtext8">
+            <img src="image/Delicacies_Tsukemono Sushi.jpg" alt="Tsukemono Sushi.jpg">
+            <h2>Tsukemono Sushi (漬物すし)</h2>
+            <h3>A classic Japanese treat called tsukemono sushi consists of vinegar rice with a variety of pickled
+                vegetables on top. Its crisp texture and the unique flavour of the pickled vegetables are highlighted
+                with every bite, giving the sushi experience a deeper and more sophisticated flavour experience.
+            </h3>
+        </div>
+        <hr class="hr4">
+        <div class="footer">
+            <div class="leftfooter">
+                <br>
+                <h5>Privacy Policy</h5>
+                <h5>©Tour Maguro Kyoto City Travel<br>All Rights Reserved.</h5>
+            </div>
+            <div class="middlefooter">
+                <h4>Contact Us</h4>
+                <h6>Instagram | Facebook | X | WhatsApp | Pinterest</h6>
+                <h5>Address: <br>5534 Lucilla Ridge, Etheleneside, DE 52772,<br>the United States of America</h5>
+            </div>
+            <div class="rightfooter">
+                <br>
+                <h5>E-mail : tourmaguro@gmail.com</h5>
+                <h5>Fax: 04-888 9190 </h5>
+            </div>
+        </div>
+</body>
+
+</html>

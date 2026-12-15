@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Souvenirs</title>
+    <link rel="stylesheet" type="text/css" href="souvenirs.css">
+</head>
+
+<body>
+    <div class="Overall">
+        <div class="navibar">
+            <ul>
+                <div class="navipic">
+                    <li><a href="index.html"><img src="image/Homepage_Logo_lefttop_new.png"
+                                alt="TourMaguro.logo"></a></li>
+                </div>
+                <div class="navifonts">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="delicacies.html">Delicacies</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="sites.html">Sites</a></li>
+                    <li><a href="souvenirs.html">Souvenirs</a></li>
+                    <li><a href="tips.html">Tips</a></li>
+                </div>
+            </ul>
+        </div>
+        <div class="slideshow-container">
+
+            <div class="mySlides fade">
+                <div class="numbertext">1 / 3</div>
+                <img src="image/Souvenirs_hero1.jpg" style="width:100%">
+                <div class="text">Souvenirs : Goldfish Toy</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">2 / 3</div>
+                <img src="image/Souvenirs_hero2.jpg" style="width:100%">
+                <div class="text">Souvenirs : Teru teru bōzu</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">3 / 3</div>
+                <img src="image/Souvenirs_hero3.jpg" style="width:100%">
+                <div class="text">Souvenirs ： Daruma</div>
+            </div>
+
+        </div>
+        <br>
+
+        <div style="text-align:center">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <script>
+            let slideIndex = 0;
+            showSlides();
+
+            function showSlides() {
+                let i;
+                let slides = document.getElementsByClassName("mySlides");
+                let dots = document.getElementsByClassName("dot");
+                for (i = 0; i < slides.length; i++) {
+                    slides[i].style.display = "none";
+                }
+                slideIndex++;
+                if (slideIndex > slides.length) { slideIndex = 1 }
+                for (i = 0; i < dots.length; i++) {
+                    dots[i].className = dots[i].className.replace(" active", "");
+                }
+                slides[slideIndex - 1].style.display = "block";
+                dots[slideIndex - 1].className += " active";
+                setTimeout(showSlides, 2000); // Change image every 2 seconds
+            }
+        </script>
+        <div class="topic">
+            <h1>Souvenirs - Purchase and Treasure.</h1>
+        </div>
+        <hr class="hr2">
+        <div class="content1">
+            <h2>Explore Kyoto's attractive selection of traditional toys and mementos, which are ideal for bringing a
+                little bit of Japanese culture home. Savour the deep flavours of matcha powder or indulge in delicious
+                mochi desserts. Discover the spirit of Kyoto's workmanship and charm with these beautiful origami paper
+                cranes or funny daruma otoshi dolls. These mementos serve as treasured memories of your trip and
+                perfectly represent the essence of the city's ageless customs.</h2>
+        </div>
+        <div class="boxtextsect">
+        </div>
+        <hr class="hr3">
+        <div class="subtopic3">
+            <h1>Toys / Snacks</h1>
+            <div class="boxtextsect">
+                <div class="3column1">
+                    <img src="image/Souvenirs_Furin.png" alt="Furin.jpg">
+                    <img src="image/Souvenirs_Kendama.jpg" alt="Kendama.jpg">
+                    <img src="image/Souvenirs_Daruma Otoshi.jpg" alt="Daruma Otoshi.jpg">
+                </div>
+                <table>
+                    <tr>
+                        <th class="furin">Furin</th>
+                        <th class="kendama">Kendama</th>
+                        <th class="daurmaotoshi">Daruma Otoshi</th>
+                    </tr>
+                </table>
+                <table>
+                    <tr>
+                        <th class="furin4">風鈴</th>
+                        <th class="kendama5">けん玉</th>
+                        <th class="darumaotoshi6">だるま落とし</th>
+                    </tr>
+                </table>
+                <table class="recommendations">
+                    <tr>
+                        <th><A href="https://anything-from-japan.com/art-craft/glass/edo-furin-glass-wind-chimes">Purchase
+                                Here!!!</A></th>
+                        <th><A href="https://g.co/kgs/fvdBmPA">Purchase Here!!!</A></th>
+                        <th><A href="https://g.co/kgs/p1VYZUH">Purchase Here!!!</A></th>
+                    </tr>
+                </table>
+            </div>
+            <div class="boxtextfurin">
+                <h3>Traditional Japanese wind chimes called furin have exquisite shapes and calming melodies. They are
+                    often constructed of glass or metal. Furin are highly valued in Kyoto for their capacity to create a
+                    sense of peace among the heat of the summer. Their soft tinkling in the wind reflects the beauty of
+                    Japanese workmanship and the enjoyment of nature, creating a refreshing mood in homes and gardens.
+                </h3>
+            </div>
+            <div class="boxtextkendama">
+                <h3>The ancient Japanese skill toy known as kendama consists of a wooden handle to which a ball is tied
+                    with a thread. It's a classic game from Kyoto and beyond that dates back to the Edo era. You need to
+                    be very precise and agile to do feats like lighthouses, cups, and spikes. Kendama, a game for all
+                    ages, is a reflection of the fun and artistry of Japan.
+                </h3>
+            </div>
+            <div class="boxtextdarumaotoshi">
+                <h3>A traditional toy from Japan is called Daruma Otoshi. The word "Otoshi" means "to drop," and the
+                    first half of the term "Daruma" is the name of the doll, which is often the face of an angry-looking
+                    Japanese samurai-like person, however it may also be friendly-looking depending on the artist who
+                    drew it.
+                </h3>
+            </div>
+            <div class="subtopic">
+                <div class="boxtextsect">
+                    <div>
+                        <img src="image/Souvenirs_senbei.png" alt="Senbei.jpg">
+                        <img src="image/Souvenirs_mochi.jpg" alt="Mochi.jpg">
+                        <img src="image/Souvenirs_matcha.jpg" alt="Matcha.jpg">
+                    </div>
+                    <table>
+                        <tr>
+                            <th class="senbei">Senbei</th>
+                            <th class="mochi">Mochi</th>
+                            <th class="matcha">Matcha</th>
+                        </tr>
+                    </table>
+                    <table>
+                        <tr>
+                            <th class="senbei1">煎餅</th>
+                            <th class="mochi2">もち</th>
+                            <th class="matcha3">抹茶</th>
+                        </tr>
+                    </table>
+                    <table class="recommendations">
+                        <tr>
+                            <th><A
+                                    href="https://www.tripadvisor.com/Restaurant_Review-g298564-d3788826-Reviews-Honke_Fune_Hashiya-Kyoto_Kyoto_Prefecture_Kinki.html">Purchase
+                                    Here!!!</A></th>
+                            <th><A href="https://g.co/kgs/KJeouxN">Purchase Here!!!</A></th>
+                            <th><A href="https://g.co/kgs/aE8Vvj1">Purchase Here!!!</A></th>
+                        </tr>
+                    </table>
+                </div>
+                <div class="boxtextsenbei">
+                    <h3>Indulge in Kyoto's famous senbei, crispy rice crackers, at Honke Fune Hashiya. This historic
+                        establishment offers artisanal senbei made with Kyoto-grown rice, available in a variety of
+                        flavors
+                        including sweet and savory options. Enjoy a taste of tradition while strolling through Kyoto's
+                        charming streets.</h3>
+                </div>
+                <div class="boxtextmochi">
+                    <h3>In Kyoto, mochi is a beloved traditional treat made from glutinous rice pounded into a chewy
+                        texture. Often filled with sweet bean paste or seasonal flavors, it's a delightful confection
+                        enjoyed by locals and visitors alike, reflecting Kyoto's rich culinary heritage.</h3>
+                </div>
+                <div class="boxtextmatcha">
+                    <h3>Green tea powder, or matcha, is a staple of Kyoto's culinary and cultural traditions. Matcha,
+                        which
+                        is renowned for its intense colour and flavour, is used in both traditional tea ceremonies and a
+                        variety of sweets and pastries, including matcha ice cream. Discover the spirit of Kyoto with
+                        its
+                        matcha products, which honour the city's strong connection to tea culture.
+                    </h3>
+                </div>
+                <hr><br>
+                <div class="footer">
+                    <div class="leftfooter">
+                        <br>
+                        <h5>Privacy Policy</h5>
+                        <h5>©Tour Maguro Kyoto City Travel<br>All Rights Reserved.</h5>
+                    </div>
+                    <div class="middlefooter">
+                        <h4>Contact Us</h4>
+                        <h6>Instagram | Facebook | X | WhatsApp | Pinterest</h6>
+                        <h5>Address: <br>5534 Lucilla Ridge, Etheleneside, DE 52772,<br>the United States of America
+                        </h5>
+                    </div>
+                    <div class="rightfooter">
+                        <br>
+                        <h5>E-mail : tourmaguro@gmail.com</h5>
+                        <h5>Fax: 04-888 9190 </h5>
+                    </div>
+                </div>
+            </div>
